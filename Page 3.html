@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<title>Tables/Feedback</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="">
+<style>
+.site-nav{ 
+    background:#002366;
+    padding:0.5rem 1rem;
+    display:inline-block;
+    border-radius:4px;
+}
+.site-nav a{
+    font-size:2rem;
+    margin-right:2rem;
+    text-decoration:none;
+    display:inline-block;
+    color:yellow;
+    font-weight:800;
+}
+input[type="submit"], input[type="reset"]{
+    background:#f8d7da;
+    border:1px solid #f5c2c7;
+    color:#000;
+    padding:0.4rem 0.6rem;
+    border-radius:4px;
+    cursor:pointer;
+}
+/* Form styling */
+.form-box{
+    background:#e6ffda;
+    max-width:600px;
+    margin:1rem 0 1rem 1rem;
+    padding:1rem;
+    border-radius:6px;
+}
+.form-left{float:left; max-width:320px; margin-right:1rem}
+.form-box textarea{width:100%; background:#eafbe2; border:1px solid #bcd; padding:0.5rem}
+</style>
+<script src=""></script>
+<body>
+
+
+<!--Navigation Links-->
+<nav class="site-nav">
+    <a href="index.html">League of Legends</a>
+    <a href="Page 2.html">Characters</a>
+    <a href="Page 3.html">Tables/Feedback</a>
+</nav>
+
+<img src="LOL3.jpeg" alt="LoL"style="width:800px;height:600px;">
+
+<style>
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+</style>
+<table 
+style="width:50%">
+
+<tr>
+    <th>Charater</th>
+    <th>Class</th>
+    <th>Damage type</th>
+</tr>
+<tr>
+    <td>Garen</td>
+    <td>Tank, Bruiser</td>
+    <td>Attack Damage, Health</td>
+</tr>
+<tr>
+    <td>Katarina</td>
+    <td>Assassin, Tank</td>
+    <td>Ability Power, Attack Damage, Health</td>
+</tr>
+</table>
+
+<div class="">
+ <h1>2 Characters</h1>
+ <p>More characters available soon!</p>
+</div>
+
+<!-- Comment box (smaller, left-aligned, light green) -->
+<form action="#" method="post" class="form-box form-left">
+    <label for="comments">Comments:</label><br>
+    <textarea id="comments" name="comments" rows="5"></textarea><br>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+</form>
+
+</body>
+</html>
